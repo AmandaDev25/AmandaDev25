@@ -1,19 +1,36 @@
 
-######  I am interested in the area of ​​software development, mainly front-end
-######  I’m currently learning JavaScript, TypeScript, React, CSS, Bootstrap, MUI, HTML5, NodeJS, Git BitBucket GitLab & GitHub
-######  I’m looking to collaborate on Web development
+# Hi, I'm a Software Developer! 👋
 
+I'm a Software Developer with experience in **Front-End and Back-End development**, focused on building responsive, functional, and user-friendly web applications.
 
+I have professional experience working with **React and .NET**, as well as developing web solutions using modern technologies. I'm continuously improving my skills and expanding my knowledge in software architecture, API development, and modern web development practices.
 
-###  Main Skills: ###
+I'm currently deepening my knowledge of:
 
-<a href="https://legacy.reactjs.org/docs/getting-started.html"><img src="./assets/react.svg" alt="react" height="100" title="React documentation"></a>
-<a href="https://nodejs.org/en/docs/guides"><img src="./assets/node.svg" alt="node" height="100" title="Node documentation"></a>
+- JavaScript and TypeScript
+- React and Next.js
+- Node.js
+- HTML5, CSS3 and Bootstrap
+- Material UI (MUI)
+- RESTful APIs
+- Git, GitHub, GitLab and Bitbucket
 
-###  Work that contributes: 
-  https://www.calhasfranco.com.br/
-  <br />
-  https://meumenudigital.netlify.app/clientes
-   <br />
-  https://neivcsystem.netlify.app/
+### 💻 Main Technologies
+
+<a href="https://react.dev/"><img src="./assets/react.svg" alt="React" height="80" title="React"></a>
+<a href="https://nodejs.org/"><img src="./assets/node.svg" alt="Node.js" height="80" title="Node.js"></a>
+
+### 🚀 Professional Projects
+
+Here are some projects I have contributed to:
+
+- [Calhas Franco](https://www.calhasfranco.com.br/)
+- [Meu Menu Digital](https://meumenudigital.netlify.app/clientes)
+- [Neivc System](https://neivcsystem.netlify.app/)
+
+### 🎯 Career Goals
+
+I'm passionate about software development, especially Front-End engineering, and I'm always looking for opportunities to contribute to challenging projects, collaborate with development teams, and build high-quality web solutions.
+
+**Let's connect and build something great together!**
 
