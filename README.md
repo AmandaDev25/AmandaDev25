@@ -25,7 +25,7 @@ I'm currently deepening my knowledge of:
 Here are some projects I have contributed to:
 
 - [Calhas Franco](https://www.calhasfranco.com.br/)
-- [Meu Menu Digital](https://meumenudigital.netlify.app/clientes)
+- [Meu Menu Digital](https://escolhacertadigital.netlify.app/)
 - [Neivc System](https://neivcsystem.netlify.app/)
 
 ### 🎯 Career Goals
