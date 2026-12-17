@@ -4,7 +4,7 @@ I have professional experience working with **React, Next.js, TypeScript, and .N
 
 ---
 
-### 💻 Tech Stack & Tools
+###  Tech Stack & Tools
 
 **Front-End**
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -33,7 +33,7 @@ I have professional experience working with **React, Next.js, TypeScript, and .N
 
 ---
 
-### 🚀 Featured Projects
+###  Featured Projects
 
 Here are some of the projects I have contributed to:
 
@@ -43,10 +43,10 @@ Here are some of the projects I have contributed to:
 
 ---
 
-### 🎯 What I'm Looking For
+###  What I'm Looking For
 
 I'm always excited to collaborate on challenging projects, contribute to high-quality software, and keep evolving as a developer. I'm currently open to new opportunities and connecting with other developers and tech teams.
 
-### 📫 Let's Connect!
+###  Let's Connect!
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amandaluiza1998/)
