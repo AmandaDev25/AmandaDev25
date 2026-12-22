@@ -18,7 +18,7 @@ Experienced with **React, Next.js, TypeScript, and .NET**, translating product r
 
 - **[Calhas Franco](https://www.calhasfranco.com.br/)** — Institutional web presence.
 - **[Meu Menu Digital](https://escolhacertadigital.netlify.app/)** — Digital ordering/menu experience.
-- **[Neivc System](https://neivcsystem.netlify.app/)** — Web system interface.
+- **[Neivcs System](https://neivcsystem.netlify.app/)** — Web system interface.
 
 ---
 
